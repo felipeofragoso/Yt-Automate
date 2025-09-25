@@ -1,0 +1,411 @@
+{"level":30,"time":"2025-09-25T17:37:38.311Z","pid":11588,"hostname":"Vertis-0111F","msg":"Listening on 127.0.0.1:60637"}
+(node:11588) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-09-25T17:37:38.871Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-25T17:37:39.432Z","pid":11588,"hostname":"Vertis-0111F","msg":"Adding browser to stack: chromium, version: 140.0.7339.186"}
+{"level":30,"time":"2025-09-25T17:37:39.432Z","pid":11588,"hostname":"Vertis-0111F","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-25T17:37:39.433Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-25T17:37:39.445Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-09-25T17:37:39.445Z","pid":11588,"hostname":"Vertis-0111F","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2025-09-25T17:37:39.446Z","pid":11588,"hostname":"Vertis-0111F","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@665a7c56b2d1e0c2dcae0315e06930ef\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=6481e7ad-29a6-45c1-9c82-bf138b7dc2c9\"}"}
+{"level":30,"time":"2025-09-25T17:37:39.446Z","pid":11588,"hostname":"Vertis-0111F","msg":"Trace file: "}
+{"level":30,"time":"2025-09-25T17:37:39.470Z","pid":11588,"hostname":"Vertis-0111F","msg":"Setting default timeout for context context=0d20fb8e-fc84-43cf-8436-f3ac0cc413e9 to 10000"}
+{"level":30,"time":"2025-09-25T17:37:39.471Z","pid":11588,"hostname":"Vertis-0111F","msg":"Changed active context: context=0d20fb8e-fc84-43cf-8436-f3ac0cc413e9"}
+{"level":30,"time":"2025-09-25T17:37:39.471Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method newContext"}
+{"level":30,"time":"2025-09-25T17:37:39.483Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-25T17:37:39.484Z","pid":11588,"hostname":"Vertis-0111F","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@665a7c56b2d1e0c2dcae0315e06930ef\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=0d20fb8e-fc84-43cf-8436-f3ac0cc413e9\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@3432023c33abed0d0ae03fea70044e3a\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=6481e7ad-29a6-45c1-9c82-bf138b7dc2c9\"}"}
+{"level":30,"time":"2025-09-25T17:37:39.674Z","pid":11588,"hostname":"Vertis-0111F","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-25T17:37:39.674Z","pid":11588,"hostname":"Vertis-0111F","msg":"Changed active page"}
+{"level":30,"time":"2025-09-25T17:37:42.019Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-25T17:37:42.028Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:42.028Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with input[name=\"search_query\"] in page."}
+{"level":30,"time":"2025-09-25T17:37:42.061Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:42.067Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T17:37:42.067Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with input[name=\"search_query\"] in page."}
+{"level":30,"time":"2025-09-25T17:37:42.111Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T17:37:42.117Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method press"}
+{"level":30,"time":"2025-09-25T17:37:42.118Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with input[name=\"search_query\"] in page."}
+{"level":30,"time":"2025-09-25T17:37:42.187Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method press"}
+{"level":30,"time":"2025-09-25T17:37:42.192Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:42.192Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:43.373Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 6 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '505 Official Arctic Monkeys' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: 'Arctic Monkeys - Why\'d You Only Call Me When You\'re High? (Official Video)' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: 'Arctic Monkeys - Why\'d You Only Call Me When You\'re High? Rodrigo Lima Rodrigo' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:43.377Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:43.377Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:43.642Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 6 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:43.646Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:43.646Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+{"level":30,"time":"2025-09-25T17:37:43.994Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 6 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:43.998Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:43.998Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:44.355Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 7 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:44.358Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:44.358Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:44.787Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 8 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:44.793Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:44.793Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:45.280Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 9 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:45.283Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:45.283Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:45.767Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 9 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:45.770Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:45.770Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:46.242Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 9 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:46.245Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:46.245Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+{"level":30,"time":"2025-09-25T17:37:46.832Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 10 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:46.836Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:46.837Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+{"level":30,"time":"2025-09-25T17:37:47.476Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 11 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:47.480Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:47.480Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:48.113Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 12 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:48.116Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:48.116Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+{"level":30,"time":"2025-09-25T17:37:48.756Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 13 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:48.758Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:48.759Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+{"level":30,"time":"2025-09-25T17:37:49.529Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 14 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:49.532Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:49.532Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:50.380Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 19 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:50.384Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:50.384Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+{"level":30,"time":"2025-09-25T17:37:51.246Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 19 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:51.250Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:51.250Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2025-09-25T17:37:52.131Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 20 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:52.134Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T17:37:52.134Z","pid":11588,"hostname":"Vertis-0111F","msg":"Strict mode is enabled, find Locator with ytd-video-renderer in page."}
+{"level":30,"time":"2025-09-25T17:37:53.094Z","pid":11588,"hostname":"Vertis-0111F","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Error: strict mode violation: locator('ytd-video-renderer') resolved to 21 elements:
+    1) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:26 4:26 Tocando agora' })
+    2) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:04 3:04 Tocando agora I' })
+    3) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '24:07 24:07 Tocando agora' })
+    4) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:14 4:14 Tocando agora 505' })
+    5) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:49 4:49 Tocando agora' })
+    6) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '2:42 2:42 Tocando agora' })
+    7) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:44 3:44 Tocando agora' })
+    8) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '4:04 4:04 Tocando agora No. 1' })
+    9) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:16 3:16 Tocando agora' })
+    10) <ytd-video-renderer is-search="" lockup="true" use-search-ui="" use-bigger-thumbs="" inline-title-icon="" bigger-thumbs-style="BIG" class="style-scope ytd-item-section-renderer">…</ytd-video-renderer> aka locator('ytd-video-renderer').filter({ hasText: '3:28 3:28 Tocando agora' })
+    ...
+
+Call log:
+[2m  - waiting for locator('ytd-video-renderer') to be visible[22m
+
+    at waitForElementState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:11480:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\FelipeFragoso\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\Browser\wrapper\index.js:13381:28)
+=============================================================
+{"level":30,"time":"2025-09-25T17:37:53.099Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2025-09-25T17:37:53.100Z","pid":11588,"hostname":"Vertis-0111F","Take screenshot with options: ":{"path":"C:\\Users\\FelipeFragoso\\Documents\\search_robot_yt\\browser\\screenshot\\fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2025-09-25T17:37:53.397Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2025-09-25T17:37:53.416Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.418Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.420Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.422Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.425Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.427Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.431Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.433Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.435Z","pid":11588,"hostname":"Vertis-0111F","msg":"Changed active context: context=0d20fb8e-fc84-43cf-8436-f3ac0cc413e9"}
+{"level":30,"time":"2025-09-25T17:37:53.435Z","pid":11588,"hostname":"Vertis-0111F","msg":"Changing current active page: page=e2c0becb-e901-44b5-a569-adf7423f8ab3"}
+{"level":30,"time":"2025-09-25T17:37:53.435Z","pid":11588,"hostname":"Vertis-0111F","msg":"Changed active page"}
+{"level":30,"time":"2025-09-25T17:37:53.440Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-09-25T17:37:53.463Z","pid":11588,"hostname":"Vertis-0111F","msg":"Removed page=f35812ac-6dd4-4a36-a1ce-40ec62f09d3b from context=0d20fb8e-fc84-43cf-8436-f3ac0cc413e9 page stack"}
+{"level":30,"time":"2025-09-25T17:37:53.498Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-09-25T17:37:53.512Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.513Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T17:37:53.611Z","pid":11588,"hostname":"Vertis-0111F","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-09-25T17:37:53.880Z","pid":11588,"hostname":"Vertis-0111F","msg":"End of node method closeAllBrowsers"}
